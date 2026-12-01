@@ -7,7 +7,7 @@ I got into this through data: cleaning it, testing it, turning it into something
 Still a data person. I just own the whole pipeline now.
 
 <p align="center">
-  <a href="https://vfbuildershub.com"><img src="assets/card-hub.svg" width="49%" alt="VF Builders Hub: construction management platform in production. 170+ MCP tools, about 1,000 commits."></a>
+  <img src="assets/card-hub.svg" width="49%" alt="VF Builders Hub: construction management platform in production. 170+ MCP tools, about 1,000 commits.">
   <img src="assets/card-cos.svg" width="49%" alt="VF-COS: an AI chief of staff running two construction companies on live data.">
   <img src="assets/card-loop.svg" width="49%" alt="Mark Loop: agents QA my apps in a disposable VM; a bug only counts once a plain script reproduces it.">
   <a href="https://github.com/Isaqdn03/Data-Analysis-Projects"><img src="assets/card-data.svg" width="49%" alt="Data analysis portfolio: twelve projects from EDA to machine learning, churn model at 93% accuracy."></a>
